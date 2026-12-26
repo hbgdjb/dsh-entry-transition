@@ -371,3 +371,7 @@ node harness/measure-frames.mjs     # 【真实环境】量帧时间 + 推进一
 - 过渡画面每次浏览器会话只播一次（`sessionStorage`）；想要每次都播，把 `playOncePerSession` 设为 `false`。
 - 圆角只改"形状"不改半径：各组件沿用设计系统自己的半径（气泡 8–12px、菜单 6px 等）。
 - `preview/` 下的独立走查页是评审伴生件，真实行为以 `lib/` + 实机为准。
+
+## License
+
+MITNC-1.1 (MIT + No Capture License) — see [LICENSE](LICENSE).
